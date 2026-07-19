@@ -13,8 +13,7 @@ stored or processed. However, if you discover a security-relevant issue (e.g.
 a dependency with a known CVE), please:
 
 1. **Do not open a public GitHub issue.**
-2. Email **ovishkh@users.noreply.github.com** with the subject line
-   `[SECURITY] FIFA-WC2026`.
+2. Report via the GitHub private vulnerability reporting feature or reach out privately.
 3. Include a description of the issue, the affected component, and (if
    possible) a reproducible proof-of-concept.
 

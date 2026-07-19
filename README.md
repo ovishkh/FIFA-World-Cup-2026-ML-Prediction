@@ -2,7 +2,6 @@
 
 <div align="center">
 
-[![CI](https://github.com/ovishkh/FIFA-World-Cup-2026-ML-Prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/ovishkh/FIFA-World-Cup-2026-ML-Prediction/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue?logo=python)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Live Bracket](https://img.shields.io/badge/Live%20Bracket-GitHub%20Pages-brightgreen)](https://ovishkh.github.io/FIFA-World-Cup-2026-ML-Prediction)
@@ -171,6 +170,11 @@ The exported `bracket_full.json` feeds a self-contained interactive HTML bracket
 champion odds).
 
 **[→ Live on GitHub Pages](https://ovishkh.github.io/FIFA-World-Cup-2026-ML-Prediction)**
+
+<div align="center">
+  <img src="docs/img/fifa-1.png" alt="Bracket View" width="48%" />
+  <img src="docs/img/fifa-2.png" alt="Stats View" width="48%" />
+</div>
 
 ---
 
